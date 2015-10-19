@@ -12,9 +12,9 @@ Because why not? I've been interested in game development technology for a long 
 
 * Engine Features
 
-1-  Cross platform (PC / iOS / Android / Windows Phone 8)
-2- 3D rendering using OpenGL, GLES1.1, and DirectX11
-3- Memory leak tracking
+1 Cross platform (PC / iOS / Android / Windows Phone 8)
+2 3D rendering using OpenGL, GLES1.1, and DirectX11
+3 Memory leak tracking
 
 
 
