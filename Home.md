@@ -29,7 +29,7 @@ High Level:
 
 1. Object Model framework, with serialization, ref. counting, weak handles, and polymorphism support
 2. Entity Component System (ECS)
-3. Generic entity hierarchy handling allowing the have 3D or 2D hierarchies, or both in the same tree
+3. Generic entity hierarchy handling allowing to have 3D or 2D hierarchies, or both in the same tree
 4. Quad-tree partitioning
 5. Collision handling
 6. Context stacking and switching
