@@ -24,7 +24,7 @@ Low Level:
 High Level:
 
 1. Object Model framework, with serialization, ref. counting, and weak handles support.
-2. 
+2. Resource
 
 
 
