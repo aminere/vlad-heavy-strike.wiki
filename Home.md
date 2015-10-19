@@ -8,7 +8,7 @@ In addition to the game source, this includes the full game pipeline (engine, ed
 
 **Why make a game engine from scratch?**
 
-Because why not? I've been interested in game development technology for a long time, even more than playing or making games. It's no coincidence that I chose my university's thesis project to be about a [Game Development Environment](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxhbWluZXJlaGlvdWl8Z3g6NzQxZDllNWVlMzNkOTIzNQ). I always wanted to do it and now I can fairly say I did. However, I must say that although this has great educational and professional value, it's obviously not the most efficient way of making a game today.
+Because why not? I've been interested in game development technology for a long time, even more than playing or making games. It's no coincidence that I made my university's thesis project about a [Game Development Environment](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxhbWluZXJlaGlvdWl8Z3g6NzQxZDllNWVlMzNkOTIzNQ). I always wanted to do it and now I can fairly say I did. However, I must say that although this has great educational and professional value, it's obviously not the most efficient way of making a game today.
 
 **Non exhaustive list of Engine Features**
 
