@@ -10,21 +10,30 @@ In addition to the game source, this includes the full game pipeline (engine, ed
 
 Because why not? I've been interested in game development technology for a long time, even more than playing or making games. It's no coincidence that I chose my university's thesis project to be about a [Game Development Environment](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxhbWluZXJlaGlvdWl8Z3g6NzQxZDllNWVlMzNkOTIzNQ). I always wanted to do it and now I can fairly say I did. However, I must say that although this has great educational and professional value, it's obviously not the most efficient way of making a game today.
 
-**Engine Features**
+**Non exhaustive list of Engine Features**
 
 Low Level:
 
 1. Cross platform targets (PC / iOS / Android / Windows Phone 8)
 2. 3D rendering using OpenGL, GLES1.1, and DirectX11
 3. Memory allocation tracking (full leak & allocation reporting)
-4. File system abstraction
-5. Network socket abstraction
-6. Multi-threading utilities
+4. 3D Math library
+5. File system abstraction
+6. Network socket abstraction
+7. Multi-threading abstraction
+8. Touch and Key input abstraction
+9. FBX and PNG support through fbxsdk and libpng
+10. OGG and WAV support through cricket audio
 
 High Level:
 
-1. Object Model framework, with serialization, ref. counting, and weak handles support.
-2. Resource
+1. Object Model framework, with serialization, ref. counting, and weak handles support
+2. Entity Component System (ECS)
+3. Generic entity hierarchy handling allowing the have 3D or 2D hierarchies, or both in the same tree
+4. Quad-tree partitioning
+5. Collision handling
+6. Context stacking and switching
+
 
 
 
