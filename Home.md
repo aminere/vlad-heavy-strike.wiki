@@ -13,6 +13,7 @@ Because why not? I've been interested in game development technology for a long 
 * Engine Features
 
 Low Level:
+
 1. Cross platform targets (PC / iOS / Android / Windows Phone 8)
 2. 3D rendering using OpenGL, GLES1.1, and DirectX11
 3. Memory allocation tracking (full leak & allocation reporting)
@@ -21,6 +22,7 @@ Low Level:
 6. Multi-threading utilities
 
 High Level:
+
 1. Object Model framework, with serialization, ref. counting, and weak handles support.
 2. 
 
