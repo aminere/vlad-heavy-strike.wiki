@@ -24,6 +24,7 @@ Low Level:
 8. Touch and Key input abstraction
 9. FBX and PNG support through fbxsdk and libpng
 10. OGG and WAV support through cricket audio
+11. Event system
 
 High Level:
 
